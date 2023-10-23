@@ -53,3 +53,8 @@ _Itálico_ pode ser obtido metendo a entre dois underscores (\_assim\_) ou entre
 **Bold** pode ser obtido colocando dois asteriscos no início da palavra/frase pretendida e dois no final. \*\*assim\*\*.
 
 ~Texto rasurado~ está rasurado pois está entre dois '~', \~assim\~.
+
+## Links
+
+* Link para um site: [Github](https://github.com)
+* Link para uma seção na mesma página: [Voltar para o início]()
