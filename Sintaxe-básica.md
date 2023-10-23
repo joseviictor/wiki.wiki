@@ -48,4 +48,8 @@ Na prática utilizam-se símbolos diferentes para níveis diferentes
 
 ## Realces
 
-_Itálico_ pode ser obtido metendo a palavra/frase pretendida entre dois underscores '_' ou entre dois asteriscos '*'. _Isto é itálico_ e *isto também*.
+_Itálico_ pode ser obtido metendo a entre dois underscores (\_assim\_) ou entre dois asteriscos '*' (\*assim\*). 
+
+**Bold** pode ser obtido colocando dois asteriscos no início da palavra/frase pretendida e dois no final. \*\*assim\*\*.
+
+~Texto rasurado~ está rasurado pois está entre dois '~', \~assim\~.
