@@ -59,3 +59,38 @@ _Itálico_ pode ser obtido metendo a entre dois underscores (\_assim\_) ou entre
 * Link para um site: [Github](https://github.com)
 * Link para uma seção na mesma página: [Voltar para o início]()
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)
+
+Utilizando links de referência:
+
+[github]: https://github.com
+[ualg]: https://ualg.pt
+[google]: https://google.com
+
+Podem utilizar o [site do google][google].
+
+## Imagem
+
+Inserir uma imagem é como inserir um link mas precedido de um ponto de exclamação '!'.
+
+![markdown](https://cdn.hashnode.com/res/hashnode/image/upload/v1695562959410/3c77911f-b04e-459f-8928-d23df2b5d780.png?w=1600&h=840&fit=crop&crop=entropy&auto=compress,format&format=webp)
+
+## Código
+
+Para inserir blocos de código mete-se entre três ```:
+
+```python 
+if __name__ == '__main__':
+    print('Hello World')
+```
+
+## Citação de texto
+
+Para citar um texto deve-se iniciar a linha com >
+
+> Era uma vez um texto que precisava ser citado.
+
+## Separador
+
+Para criar uma linha horizontal basta digitar três traços assim: '---'
+---
+
