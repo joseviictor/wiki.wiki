@@ -29,4 +29,4 @@ Número | Nome | Código Postal | Morada
 
 ---
 
-Voltar para a página da [sintaxe básica]()
+Voltar para a página da [sintaxe básica](./Sintaxe-básica)
