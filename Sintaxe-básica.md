@@ -59,6 +59,7 @@ _Itálico_ pode ser obtido metendo a entre dois underscores (\_assim\_) ou entre
 * Link para um site: [Github](https://github.com)
 * Link para uma seção na mesma página: [Voltar para o início]()
 * Link para um ficheiro no repositório: [README](../blob/main/README.md)
+* Link para outra página do wiki: [página da sintaxe extendida](./Sintaxe-Extendida)
 
 Utilizando links de referência:
 
